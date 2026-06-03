@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mi Primera App</string>
+    <string name="title">Mi Primera App</string>
+    <string name="subtitle">Proyecto basico en Android Studio con Java</string>
+    <string name="name_hint">Escribe tu nombre</string>
+    <string name="greeting_button">Saludar</string>
+    <string name="clear_button">Limpiar</string>
+    <string name="result_placeholder">Tu mensaje aparecera aqui</string>
+</resources>
